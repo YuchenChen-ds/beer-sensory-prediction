@@ -1,0 +1,232 @@
+﻿feature_column,matrix_label,name_verified
+acetaldehyde,Acetaldehyde,True
+CS2,Carbon disulfide,True
+DES,Diethyl sulfide,True
+DMS,Dimethyl sulfide,True
+ethyl_2.methyl_butyrate,Ethyl 2-methylbutyrate,True
+ethyl_acetate,Ethyl acetate,True
+ethyl_decanoate,Ethyl decanoate,True
+ethyl_hexanoate,Ethyl hexanoate,True
+ethyl_isovalerate,Ethyl 3-methylbutyrate,True
+ethyl_octanoate,Ethyl octanoate,True
+ethyl_propionate,Ethyl propionate,True
+H2S,Hydrogen sulfide,True
+isoamyl_alcohol,Isoamyl alcohol,True
+isobutanol,Isobutanol,True
+isobutyl_acetate,Isobutyl acetate,True
+isopentyl_acetate,Isoamyl acetate,True
+MeSH,Methanethiol,True
+octyl_acetate,Octyl acetate,True
+phenethyl_acetate,Phenethyl acetate,True
+phenethyl_alcohol,Phenethyl alcohol,True
+X4VG,4-vinylguaiacol,True
+SO2.mg.L.,Sulfur dioxide,True
+acetic_acid.g.L.,Acetic acid,True
+ammonia.mg.L.,Ammonia,True
+color.EBC.,Color,True
+betaglucan.mg.L.,Betaglucan,True
+lactic_acid.mg.L.,Lactic acid,True
+glycerol,Glycerol,True
+iron,Iron,True
+pH,pH,True
+protein.g.L.,Protein,True
+bitterness,Iso-alpha acids,True
+GFS,Sugars,True
+ethanol..v.v.,Ethanol,True
+CO2.PSI.,Carbon dioxide,True
+unfermentables,Unfermentables,True
+kcalperc,Caloric value,True
+X1.propanol,1-propanol,True
+X2.3.butanedione,Diacetyl,True
+X3.methylbutanal,3-methylbutanal,True
+propylene.glycol,Propylene glycol,True
+propyl.acetate,N-propyl acetate,True
+n.pentanol,N-pentanol,True
+X2.methyl.1.butanol,2-methyl-1-butanol,True
+isopentyl.formate,Isopentyl formate,True
+ethyl.isobutyrate,Ethyl isobutyrate,True
+X3.methyl.2.butenal,3-methyl-2-butenal,True
+X2.methyltetrahydrofuran.3.one,2-methyltetrahydrofuran-3-one,True
+ethyl.butyrate,Ethyl butyrate,True
+butyl.acetate,Butyl acetate,True
+methylpyrazine,Methylpyrazine,True
+furfural,Furfural,True
+ethyl.lactate,Ethyl lactate,True
+X3Z.hexenol,Cis-3-hexenol,True
+n.hexanol,N-hexanol,True
+styrene,Styrene,True
+X2.furanmethanol,Furfuryl alcohol,True
+X3.methyl.2.hexanol,3-methyl-2-hexanol,True
+X3.furanmethanol,3-furanmethanol,True
+X2.acetylfuran,2-acetylfuran,True
+X2.6.dimethyl.pyrazine,"2,6-dimethylpyrazine",True
+amyl.acetate,Amyl acetate,True
+ethyl.tiglate,Ethyl tiglate,True
+benzaldehyde,Benzaldehyde,True
+X5.methylfurfural,5-methylfurfural,True
+n.heptanol,N-heptanol,True
+X1.octen.3.ol,1-octen-3-ol,True
+X3.methylthio.propanol,Methionol,True
+isomaltol,Isomaltol,True
+X6.methyl.5.hepten.2.one,Methyl heptenone,True
+X2.pentyl.furan,2-pentyl furan,True
+ethyl.hex..3E..enoate,Ethyl 3-hexanoate,True
+alpha.phellandrene,α-phellandrene,True
+dehydroxy.cis.linalool.oxide,Dehydroxy-cis-linalool oxide,True
+hexyl.acetate,Hexyl acetate,True
+isopentyl.butanoate,Isopentyl butanoate,True
+X2.ethyl.1.hexanol,2-ethyl-1-hexanol,True
+beta.phellandrene,Beta-phellandrene,True
+limonene,Limonene,True
+eucalyptol,Eucalyptol,True
+benzyl.alcohol,Benzyl alcohol,True
+ethyl.hex..2E..enoate,Ethyl 2-hexenoate,True
+phenylacetaldehyde,Phenylacetaldehyde,True
+X.E..beta.ocimene,E-β-ocimene,True
+prenyl.isobutyrate,Prenyl isobutyrate,True
+ethyl.furoate,Ethyl furoate,True
+ortho.cresol,O-cresol,True
+ethyl.5.methylhexanoate,Ethyl 5-methylhexanoate,True
+X2.acetylpyrrole,2-acetylpyrrole,True
+isoamyl.lactate,Isoamyl lactate,True
+n.octanol,N-octanol,True
+cis.linalool.oxide,Cis-linalool oxide,True
+meta.cymenene,Meta-cymenene,True
+terpinolene,Terpinolene,True
+linalool,Linalool,True
+nonan.2.ol,2-nonanol,True
+n.nonanal,N-nonanal,True
+X2.methyl.benzofuran,2-methyl-benzofuran,True
+heptyl.acetate,Heptyl acetate,True
+X4.methyl.1.pentanol,4-methyl-1-pentanol,True
+neo.allo.ocimene,Neo-allo-ocimene,True
+x.methyl.1.octanol,X-methyl-1-octanol,True
+trans.dihydro.beta.terpineol,Trans-dihydro-β-terpineol,True
+cis.beta.terpineol,Cis-β-terpineol,True
+y.methyl.1.octanol,Y-methyl-1-octanol,True
+camphor,Camphor,True
+isobutyl.hexanoate,Isobutyl hexanoate,True
+nerol.oxide,Nerol oxide,True
+X.E..2.nonenal,E-2-nonenal,True
+cis.dihydro.beta.terpineol,Cis-dihydro-β-terpineol,True
+X4.ethyl.phenol,4-ethyl-phenol,True
+isoborneol,Isoborneol,True
+ethyl.benzoate,Ethyl benzoate,True
+n.nonanol,N-nonanol,True
+terpinen.4.ol,Terpinen-4-ol,True
+diethyl.succinate,Diethyl succinate,True
+vinyl.caprylate,Vinyl caprylate,True
+X1.alpha.terpineol,Alpha-terpineol,True
+ethyl..E..linalool,Ethyl linalool,True
+ethyl.nicotinate,Ethyl nicotinate,True
+citronellol,Citronellol,True
+nerol,Nerol,True
+hydroxy.methyl.furfural,5-hydroxymethylfurfural,True
+E.ocimenone,Ocimenone,True
+cumin.aldehyde,Cumin aldehyde,True
+ethyl.phenylacetate,Ethyl phenylacetate,True
+isopentyl.hexanoate,Isopentyl hexanoate,True
+geraniol,Geraniol,True
+beta.cyclohomocitral,β-cyclohomocitral,True
+E.cinnamaldehyde,Cinnamaldehyde,True
+n.decanol,N-decanol,True
+neryl.formate,Neryl formate,True
+X4.ethyl.guaiacol,4-ethyl-guaiacol,True
+X2.undecanone,2-undecanone,True
+trans.dihydro.alpha.terpinyl.acetate,Trans-dihydro-α-terpinyl acetate,True
+terpinen.4.ol.acetate,Terpinen-4-ol acetate,True
+X2.undecanol,2-undecanol,True
+delta.terpinyl.acetate,Terpiryl acetate,True
+X.E.E..2.4.decadienal,"E,E-2,4-decadienal",True
+methyl.geranate,Methyl geranate,True
+car.3.en.2.one,Car-3-en-2-one,True
+dimethoxy..E..citral,Dimethoxy-E-citral,True
+X2.butyloctanoate,2-butyl octanoate,True
+X4.methoxysalicylaldehyde,4-methoxysalicylaldehyde,True
+ethyl.hydrocinnamate,Ethyl hydrocinnamate,True
+eugenol,Eugenol,True
+gamma.nonalactone,Gamma-nonalactone,True
+methyl.para.anisate,Methyl para-anisate,True
+X.E..beta.damascenone,E-β-damascenone,True
+ethyl..9..decenoate,Ethyl 9-decenoate,True
+vanillin,Vanillin,True
+geosmin,Geosmin,True
+dodecanal,Dodecanal,True
+X4.8.alpha.epoxy.caryophyllane,"4,8-α-epoxy-caryophyllane",True
+E.caryophyllene,Caryophyllene,True
+X.E..alpha.ionone,E-α-ionone,True
+perillyl.acetate,Perillyl acetate,True
+beta.humulene,β-humulene,True
+X2.phenyl.ethyl.butyrate,2-phenyl ethyl butyrate,True
+X.Z..beta.farnesene,Z-β-farnesene,True
+pentyl.octanoate,Pentyl octanoate,True
+X.E..beta.farnesene,E-β-farnesene,True
+X2.methylbutyl.octanoate,2-methylbutyl octanoate,True
+alpha.humulene,Alpha-humulene,True
+neryl.propanoate,Neryl propanoate,True
+X9.epi..E..caryophyllene,9-epi-E-caryophyllene,True
+ethyl..E..cinnamate,Ethyl cinnamate,True
+linalool.isovalerate,Linalool isovalerate,True
+alpha.terpinyl.isobutanoate,α-terpinyl isobutanoate,True
+n.dodecanol,N-dodecanol,True
+germacrene.D,Germacrene D,True
+X.E..beta.ionone,E-β-ionone,True
+valencene,Valencene,True
+neryl.isobutanoate,Neryl isobutanoate,True
+E.methyl.isoeugenol,Methyl isoeugenol,True
+X.Z..dihydro.apofarnesal,Z-dihydro-apofarnesal,True
+butylated.hydroxytoluene,Butylated hydroxytoluene,True
+X.E..dihydro.apofarnesal,E-dihydro-apofarnesal,True
+Z.nerolidol,Z-nerolidol,True
+X.E..ortho.methoxy.cinnamaldehyde,E-ortho-methoxy cinnamaldehyde,True
+alpha.calacorene,α-calacorene,True
+E.nerolidol,E-nerolidol,True
+dihydroisocaryophyllene.epoxide,Tobacarol,True
+caryophyllene.alcohol,Caryophyllene alcohol,True
+neryl.isovalerate,Neryl isovalerate,True
+spathulenol,Spathulenol,True
+caryophyllene.oxide,Caryophyllene oxide,True
+humulene.epoxide.II,Humulene epoxide II,True
+alloaromadendrene.epoxide,Allo-aromadendrene epoxide,True
+X1.10.di.epi.cubenol,Epicubenol,True
+isopropyl.laurate,Isopropyl laurate,True
+caryophylla.4.12..8.13..dien.5.alpha.ol,"Caryophylla-4,8-dien-5-ol",True
+gamma.eudesmol,Gamma-eudesmol,True
+alpha.muurolol,α-muurolol,True
+X1.2.dihydro.8.hydroxy..2E..linalool,"1,2-dihydro-8-hydroxy-2E-linalool",True
+tau.cadinol,Tau-cadinol,True
+selin.11.en.4.alpha.ol,Kongol,True
+alpha.eudesmol,α-eudesmol,True
+X14.hydroxy.9.epi..E..caryophyllene,14-hydroxy-9-epi-(E)-caryophyllene,True
+tau.muurolol,Tau-muurolol,True
+n.tetradecanol,N-tetradecanol,True
+foeniculin,Eoeniculin,True
+cadalene,Cadalene,True
+X2.3.dihydro.farnesol,"2,3-dihydro-farnesol",True
+X2E.6Z.farnesal,"E,Z-farnesal",True
+caryophyllene.acetate,Caryophyllene acetate,True
+X14.hydroxy.alpha.humulene,14-hydroxy-α-humulene,True
+X2Z.6E.farnesal,"Z,E-farnesal",True
+X2Z.6Z.farnesol,"Z,Z-farnesol",True
+X2Z.6E.farnesol,"Z,E-farnesol",True
+ambroxide,Ambroxide,True
+benzyl.benzoate,Benzyl benzoate,True
+X2E.6E.methyl.farnesoate,"2E,6E-methyl farnesoate",True
+ethyl.tetradecanoate,Ethyl tetradecanoate,True
+X2.ethylhexylsalicylate,2-ethylhexyl acrylate,True
+isopropyl.tetradecanoate,Isopropyl tetradecanoate,True
+ethyl.pentadecanoate,Ethyl pentadecanoate,True
+methyl.hexadecanoate,Methyl hexadecanoate,True
+Z.Z.geranyl.linalool,"Z,Z-geranyl linalool",True
+ethyl.hexadecanoate,Ethyl hexadecanoate,True
+manool.oxide,Manool oxide,True
+X13.epi.manool.oxide,13-epi manool oxide,True
+isopropyl.hexadecanoate,Isopropyl hexadecanoate,True
+manool,Manool,True
+ethyl.octadecanoate,Ethyl octadecanoate,True
+ethyl.pentanoate,Ethyl pentanoate,True
+X2.ethyl.3.methylpyrazine,2-ethyl-3-methylpyrazine,True
+esters_sum,Total ester compounds,True
+aroma_hops_sum,Total hop aroma compounds,True
+acids_sum,Total acids,True
+sulfur_sum,Total sulfur compounds,True
