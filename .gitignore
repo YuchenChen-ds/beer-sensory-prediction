@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 运行输出
+results/
+结果/
+outputs/
+
+# 赛事原始材料（不公开）
+*.pdf
+*.docx
+data/8.xlsx
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
