@@ -1,0 +1,139 @@
+{
+  "inputs": [
+    {
+      "logical": "raw/1.csv",
+      "file": "数据/1.csv",
+      "sha256": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69"
+    },
+    {
+      "logical": "raw/4.csv",
+      "file": "数据/4.csv",
+      "sha256": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c"
+    },
+    {
+      "logical": "q1/problem1_oof_predictions.csv",
+      "file": "结果/q1/problem1_oof_predictions.csv",
+      "sha256": "2ff2fa988236742b02106df5a6f9d5964155668947e580c2a7715b633f80af64"
+    },
+    {
+      "logical": "q1/final_oof_per_target_metrics.csv",
+      "file": "结果/q1/final_oof_per_target_metrics.csv",
+      "sha256": "43fc13bec8f73e0591f6225818af2acd4ab8b4ba646f84e430c407efe6fdd05c"
+    },
+    {
+      "logical": "q1/final_oof_metrics_post_selection.json",
+      "file": "结果/q1/final_oof_metrics_post_selection.json",
+      "sha256": "287e12636b68dfead2d19356ddf252872a97e6479fecf2523c7ffb7707452353"
+    },
+    {
+      "logical": "q1/missingness_stress_test.csv",
+      "file": "结果/q1/missingness_stress_test.csv",
+      "sha256": "669df1273f8f0e6612410fe68ac9a98718604bb40e880c20b900af4c9fef478b"
+    },
+    {
+      "logical": "q2/graph_nodes.csv",
+      "file": "结果/q2/graph_nodes.csv",
+      "sha256": "64fcbd1911a266fe726a1e4f47e5c5a0a5f343e23d76032d28ec5acf375a0942"
+    },
+    {
+      "logical": "q2/graph_edges.csv",
+      "file": "结果/q2/graph_edges.csv",
+      "sha256": "20670a6b9465c259ee0cf44e0473e71d090d9ac52524c9c69caa806c311da78b"
+    },
+    {
+      "logical": "q2/top3_evidence.csv",
+      "file": "结果/q2/top3_evidence.csv",
+      "sha256": "05a1656e9b822f1e312e7c2e4e074fdcff40de30dd6f8bcc613b37d890c708a8"
+    },
+    {
+      "logical": "q2/top10_bootstrap_alternatives.csv",
+      "file": "结果/q2/top10_bootstrap_alternatives.csv",
+      "sha256": "c44d09867831bc014d539dacbc24181623cda2c8be19cd4d46635ccda17a6cb4"
+    },
+    {
+      "logical": "q2/factor_vs_module_stability.csv",
+      "file": "结果/q2/factor_vs_module_stability.csv",
+      "sha256": "7045b7eca996edbc0d565cc0b9c3c35f8a7c6ae8b4ce0cef2bbfe58e852ebce3"
+    },
+    {
+      "logical": "q2/analytes219/factor_vs_module_stability.csv",
+      "file": "结果/q2/analytes219/factor_vs_module_stability.csv",
+      "sha256": "c787484f51059209877f2390f54a2191258df255b04d13dcc0b7cb34e661eaf7"
+    },
+    {
+      "logical": "q3/final/generated_individual_spectra.csv",
+      "file": "结果/q3/final/generated_individual_spectra.csv",
+      "sha256": "7eb5d78b45add445f870241433dc316e63245a5dd59766d0047fc124534d0c37"
+    },
+    {
+      "logical": "q3/final/generated_individual_portraits.csv",
+      "file": "结果/q3/final/generated_individual_portraits.csv",
+      "sha256": "26ab2be0d7684232c30100df56bdef6759db1c684360de9080e5bbe710da9dcf"
+    },
+    {
+      "logical": "q3/final/style_portrait_mean.csv",
+      "file": "结果/q3/final/style_portrait_mean.csv",
+      "sha256": "316f6bc7df05ee3e254a5a2683889e678a2adff46b25425fa2ecb94e11cb7122"
+    },
+    {
+      "logical": "q3/final/transfer_selected_spectra.csv",
+      "file": "结果/q3/final/transfer_selected_spectra.csv",
+      "sha256": "a29c7be0014b7281def360dc1597b9cc9a7903a7c4343e66627a1b8e7fae36f8"
+    },
+    {
+      "logical": "q3/final/transfer_selected_portraits.csv",
+      "file": "结果/q3/final/transfer_selected_portraits.csv",
+      "sha256": "995bf67363699000b319a5a4d5407da1e88f0c3c98e3edb67c3f8d7fedafde53"
+    },
+    {
+      "logical": "q3/final/transfer_all_methods_per_source.csv",
+      "file": "结果/q3/final/transfer_all_methods_per_source.csv",
+      "sha256": "bd2080124d939a6051b47482c2bfa44f2ae7c03367692b737f1c9861431d1b9c"
+    },
+    {
+      "logical": "q3/final/transfer_constraint_details.csv",
+      "file": "结果/q3/final/transfer_constraint_details.csv",
+      "sha256": "4fdf61e6dca2c14cebff083d420ef7e25846697aed3ec82764c1e748feec2376"
+    },
+    {
+      "logical": "q3/final/generation_per_style_distance_audit.csv",
+      "file": "结果/q3/final/generation_per_style_distance_audit.csv",
+      "sha256": "f09392dfb6548b63cde77f1b3c8877f5b980abf610911610cc88d9b57097d39f"
+    },
+    {
+      "logical": "q3/final/generation_fullfit_diagnostics_NOT_HOLDOUT.csv",
+      "file": "结果/q3/final/generation_fullfit_diagnostics_NOT_HOLDOUT.csv",
+      "sha256": "6bfadfd498ae0e7d8af25042b6b44d5764607990bcc98cce1d4efb0ce15eab19"
+    },
+    {
+      "logical": "comparison/q1_development.csv",
+      "file": "结果/方法对比/q1/绘图开发集.csv",
+      "sha256": "42890f3f053502772b5458b2270b241f4b79227033b3a759661af77c35d0347e"
+    },
+    {
+      "logical": "comparison/q2_methods.csv",
+      "file": "结果/方法对比/q2/绘图方法对比.csv",
+      "sha256": "e77535fffeb4684840343a29805a3a4693adcd44382d78cfb2560c1715227068"
+    },
+    {
+      "logical": "comparison/q1_holdout.json",
+      "file": "结果/方法对比/q1/locked_test_results.json",
+      "sha256": "698fadd4d9d8dd9f3acbe33a9d08052d1029918c48521f17781eb5dce6be2443"
+    },
+    {
+      "logical": "comparison/q3_generation_development.csv",
+      "file": "结果/q3/generation_development_relative_summary.csv",
+      "sha256": "72ba445b10bbc9bed134b9d7c17f09eb133210fd79fc629895fd23bd298cf517"
+    },
+    {
+      "logical": "comparison/q3_generation_holdout.csv",
+      "file": "结果/q3/generation_test_summary.csv",
+      "sha256": "bf2aedacb06d679904c8d1eae4f8b0e4dd0167e6789f1dbc4b435be4b1c6bd76"
+    },
+    {
+      "logical": "comparison/q3_generation_interval.json",
+      "file": "结果/q3/generation_test_paired_interval.json",
+      "sha256": "2dcbb730d5e5b35d236c6a3856e8039002ac5a60023c115386f75e100e97329d"
+    }
+  ]
+}

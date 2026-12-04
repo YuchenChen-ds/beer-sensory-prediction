@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="633.6pt" viewBox="0 0 864 633.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-28T19:35:18.747040</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 633.6 
+L 864 633.6 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 38.016 470.2896 
+L 210.384 470.2896 
+L 210.384 79.0416 
+L 38.016 79.0416 
+z
+" clip-path="url(#p991bca8312)" style="fill: #ffffff; stroke: #157f83; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 243.216 470.2896 
+L 645.408 470.2896 
+L 645.408 79.0416 
+L 243.216 79.0416 
+z
+" clip-path="url(#p991bca8312)" style="fill: #ffffff; stroke: #157f83; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 678.24 470.2896 
+L 825.984 470.2896 
+L 825.984 79.0416 
+L 678.24 79.0416 
+z
+" clip-path="url(#p991bca8312)" style="fill: #ffffff; stroke: #157f83; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 259.632 202.4352 
+L 628.992 202.4352 
+L 628.992 88.0704 
+L 259.632 88.0704 
+z
+" clip-path="url(#p991bca8312)" style="fill: #ffffff; stroke: #157f83; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 259.632 331.848 
+L 628.992 331.848 
+L 628.992 217.4832 
+L 259.632 217.4832 
+z
+" clip-path="url(#p991bca8312)" style="fill: #ffffff; stroke: #157f83; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 259.632 461.2608 
+L 628.992 461.2608 
+L 628.992 346.896 
+L 259.632 346.896 
+z
+" clip-path="url(#p991bca8312)" style="fill: #ffffff; stroke: #7565aa; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 444.312 205.436718 
+Q 444.312 209.95856 444.312 212.803352 
+" clip-path="url(#p991bca8312)" style="fill: none; stroke: #157f83; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 447.312 206.803352 
+L 444.312 212.803352 
+L 441.312 206.803352 
+z
+" clip-path="url(#p991bca8312)" style="fill: #157f83; stroke: #157f83; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 444.312 334.849518 
+Q 444.312 339.37136 444.312 342.216152 
+" clip-path="url(#p991bca8312)" style="fill: none; stroke: #157f83; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 447.312 336.216152 
+L 444.312 342.216152 
+L 441.312 336.216152 
+z
+" clip-path="url(#p991bca8312)" style="fill: #157f83; stroke: #157f83; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 213.385852 274.6656 
+Q 226.8025 274.6656 238.542097 274.6656 
+" clip-path="url(#p991bca8312)" style="fill: none; stroke: #157f83; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 232.542097 271.6656 
+L 238.542097 274.6656 
+L 232.542097 277.6656 
+z
+" clip-path="url(#p991bca8312)" style="fill: #157f83; stroke: #157f83; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 648.409852 274.6656 
+Q 661.8265 274.6656 673.566097 274.6656 
+" clip-path="url(#p991bca8312)" style="fill: none; stroke: #157f83; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 667.566097 271.6656 
+L 673.566097 274.6656 
+L 667.566097 277.6656 
+z
+" clip-path="url(#p991bca8312)" style="fill: #157f83; stroke: #157f83; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 38.016 602.712 
+L 825.984 602.712 
+L 825.984 500.3856 
+L 38.016 500.3856 
+z
+" clip-path="url(#p991bca8312)" style="fill: #ffffff; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #157f83; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 70.848 62.78976 
+L 177.552 62.78976 
+" clip-path="url(#p991bca8312)" style="fill: none; stroke: #157f83; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 390.96 62.78976 
+L 497.664 62.78976 
+" clip-path="url(#p991bca8312)" style="fill: none; stroke: #157f83; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 686.448 62.78976 
+L 793.152 62.78976 
+" clip-path="url(#p991bca8312)" style="fill: none; stroke: #157f83; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 50.328 534.09312 
+L 813.672 534.09312 
+" clip-path="url(#p991bca8312)" style="fill: none; stroke: #157f83; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 235.008 591.87744 
+L 235.008 543.72384 
+" clip-path="url(#p991bca8312)" style="fill: none; stroke: #e4ebf0; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 432 591.87744 
+L 432 543.72384 
+" clip-path="url(#p991bca8312)" style="fill: none; stroke: #e4ebf0; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 628.992 591.87744 
+L 628.992 543.72384 
+" clip-path="url(#p991bca8312)" style="fill: none; stroke: #e4ebf0; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="124.2" y="47.556902" transform="rotate(-0 124.2 47.556902)">输入数据</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="444.312" y="47.556902" transform="rotate(-0 444.312 47.556902)">预测内核</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="739.8" y="47.556902" transform="rotate(-0 739.8 47.556902)">输出成果</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(71.557031 172.213284)">化合物 / 理化谱</text>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(87.809766 194.527659)">250 × 231</text>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(56.7 216.842034)">保留负值与真实缺失</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(86.7 366.956072)">连续感官值</text>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(92.207812 389.270447)">250 × 50</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="444.312" y="119.924202" transform="rotate(-0 444.312 119.924202)">① 训练侧预处理与参考等级</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 14.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(358.525242 154.471755)">中位数填补 · 保留全部样本</text>
+    <text style="font-size: 14.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(342.812 176.042317)">真实标签分位边界定义参考等级</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="444.312" y="249.337002" transform="rotate(-0 444.312 249.337002)">② 多输出 ExtraTrees 回归</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 14.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(356.472586 283.884555)">400 棵树 → 50 维连续预测</text>
+    <text style="font-size: 14.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(357.809305 305.455117)">训练集内 2 折 OOF 供校准</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="444.312" y="378.749802" transform="rotate(-0 444.312 378.749802)">③ 分布匹配分级</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 14.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(350.062 413.297355)">内层预测按参考累计比例校准</text>
+    <text style="font-size: 14.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(346.560477 434.867917)">6 个单调切点 → 0–6 相对等级</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="752.112" y="182.489259" transform="rotate(-0 752.112 182.489259)">0–6 相对等级表</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(700.68075 267.639272)">250 款 × 50 维</text>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(707.112 289.953647)">折外预测汇总</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 13.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(711.612 391.735505)">另训全量模型</text>
+    <text style="font-size: 13.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(691.362 411.818442)">供新样本与画像使用</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="432" y="523.175979" transform="rotate(-0 432 523.175979)">验证方案与防泄漏</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(89.853172 561.711156)">样本级外层 5 折</text>
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(97.512 581.050281)">风格尽量平衡</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(283.306734 561.711156)">主评价 30 维 A/F</text>
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(280.712828 581.050281)">QWK · Spearman</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(491.496 561.711156)">缺失压力检验</text>
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(477.029437 581.050281)">10% / 20% / 30%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(675.488 561.711156)">填补、切点、模型</text>
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(681.988 581.050281)">均在训练侧拟合</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p991bca8312">
+   <rect x="21.6" y="15.84" width="820.8" height="601.92"/>
+  </clipPath>
+ </defs>
+</svg>

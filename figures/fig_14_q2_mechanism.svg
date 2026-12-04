@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="655.2pt" viewBox="0 0 864 655.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-28T19:41:47.997933</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 655.2 
+L 864 655.2 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 42.12 106.6338 
+L 501.768 106.6338 
+L 501.768 31.941 
+L 42.12 31.941 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #ffffff; stroke: #157f83; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 546.912 106.6338 
+L 821.88 106.6338 
+L 821.88 31.941 
+L 546.912 31.941 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #ffffff; stroke: #7565aa; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 271.944 109.630128 
+Q 271.944 123.748563 271.944 136.189947 
+" clip-path="url(#p7e1b683072)" style="fill: none; stroke: #157f83; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 274.944 130.189947 
+L 271.944 136.189947 
+L 268.944 130.189947 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #157f83; stroke: #157f83; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 684.396 109.630128 
+Q 684.396 123.748563 684.396 136.189947 
+" clip-path="url(#p7e1b683072)" style="fill: none; stroke: #7565aa; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 687.396 130.189947 
+L 684.396 136.189947 
+L 681.396 130.189947 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #7565aa; stroke: #7565aa; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 42.12 256.0194 
+L 501.768 256.0194 
+L 501.768 171.99 
+L 42.12 171.99 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #ffffff; stroke: #157f83; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 546.912 256.0194 
+L 821.88 256.0194 
+L 821.88 171.99 
+L 546.912 171.99 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #ffffff; stroke: #7565aa; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 271.944 259.023706 
+Q 271.944 274.69606 271.944 288.691362 
+" clip-path="url(#p7e1b683072)" style="fill: none; stroke: #157f83; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 274.944 282.691362 
+L 271.944 288.691362 
+L 268.944 282.691362 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #157f83; stroke: #157f83; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 684.396 259.023706 
+Q 684.396 274.69606 684.396 288.691362 
+" clip-path="url(#p7e1b683072)" style="fill: none; stroke: #7565aa; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 687.396 282.691362 
+L 684.396 288.691362 
+L 681.396 282.691362 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #7565aa; stroke: #7565aa; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 42.12 402.2928 
+L 501.768 402.2928 
+L 501.768 293.3658 
+L 42.12 293.3658 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #ffffff; stroke: #d45d58; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 546.912 402.2928 
+L 821.88 402.2928 
+L 821.88 293.3658 
+L 546.912 293.3658 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #ffffff; stroke: #7565aa; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 504.768599 346.2732 
+Q 524.339404 346.2732 542.233158 346.2732 
+" clip-path="url(#p7e1b683072)" style="fill: none; stroke: #7565aa; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 536.233158 343.2732 
+L 542.233158 346.2732 
+L 536.233158 349.2732 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #7565aa; stroke: #7565aa; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 85.905879 391.74667 
+Q 187.783671 346.273803 87.439998 301.484497 
+" clip-path="url(#p7e1b683072)" style="fill: none; stroke: #d45d58; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 91.412428 306.323898 
+L 87.439998 301.484497 
+L 93.694976 301.210193 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #d45d58; stroke: #d45d58; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 271.944 405.290648 
+Q 271.944 422.518844 271.944 438.069989 
+" clip-path="url(#p7e1b683072)" style="fill: none; stroke: #d45d58; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 274.944 432.069989 
+L 271.944 438.069989 
+L 268.944 432.069989 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #d45d58; stroke: #d45d58; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 684.396 405.290648 
+Q 684.396 422.518844 684.396 438.069989 
+" clip-path="url(#p7e1b683072)" style="fill: none; stroke: #7565aa; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 687.396 432.069989 
+L 684.396 438.069989 
+L 681.396 432.069989 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #7565aa; stroke: #7565aa; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 42.12 548.5662 
+L 821.88 548.5662 
+L 821.88 442.7514 
+L 42.12 442.7514 
+z
+" clip-path="url(#p7e1b683072)" style="fill: #ffffff; stroke: #157f83; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="271.944" y="56.376611" transform="rotate(-0 271.944 56.376611)">样本级观测</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 14.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="271.944" y="87.472196" transform="rotate(-0 271.944 87.472196)">231 项化学 / 理化特征 + 50 维连续感官值</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 15.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="684.396" y="56.376611" transform="rotate(-0 684.396 56.376611)">官方化合物相关矩阵</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 14.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="684.396" y="87.472196" transform="rotate(-0 684.396 87.472196)">附件 2</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #157f83" x="271.944" y="156.47817" transform="rotate(-0 271.944 156.47817)">因素排序主线</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #7565aa" x="684.396" y="156.47817" transform="rotate(-0 684.396 156.47817)">社群解释支线</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="271.944" y="199.084188" transform="rotate(-0 271.944 199.084188)">逐维绝对 Pearson 排序</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="271.944" y="234.328489" transform="rotate(-0 271.944 234.328489)">按 |r| 选择 Top-3，保留正负方向</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="684.396" y="198.808797" transform="rotate(-0 684.396 198.808797)">相关图 → Louvain</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="684.396" y="234.051067" transform="rotate(-0 684.396 234.051067)">|r| ≥ 0.6 建边 · 社群划分</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="271.944" y="327.47109" transform="rotate(-0 271.944 327.47109)">完整 Bootstrap × 500</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(211.944 361.057715)">按酒款有放回抽样</text>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(158.364703 384.254864)">每次重新计算正式 Pearson Top-3</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="684.396" y="326.906949" transform="rotate(-0 684.396 326.906949)">模块与替代因素</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(618.9635 362.233305)">映射 Top-3 所属社群</text>
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(607.396 383.060055)">统计社群覆盖与替代因素</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #d45d58" transform="translate(96.284 340.886348)">重复</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #d45d58" transform="translate(89.68318 357.994036)">500 次</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243647" x="432" y="476.023896" transform="rotate(-0 432 476.023896)">汇聚为逐维 Top-3 证据表</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(262.892578 508.737284)">因素与方向   ·   入选频率   ·   Jaccard   ·   社群覆盖</text>
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #243647" transform="translate(300.660938 531.051659)">附件 6 同源旁证 + 化学名称与类别核对</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 13.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #647687" x="432" y="597.722093" transform="rotate(-0 432 597.722093)">网络用于解释，不改写排序；因素与社群分母分别定义；关联不代表因果。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7e1b683072">
+   <rect x="21.6" y="16.38" width="820.8" height="622.44"/>
+  </clipPath>
+ </defs>
+</svg>
